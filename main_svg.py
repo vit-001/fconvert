@@ -29,6 +29,8 @@ class ProteusSvgParser:
 
         self.parser.parse()
 
+        self.parser.svg.print_geometry()
+
 
         # print(self.parser.get_svg_dimensions())
         # for item in self.parser.get_groups():

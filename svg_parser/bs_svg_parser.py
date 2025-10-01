@@ -11,6 +11,8 @@ class SVGLayout():
         self.x_scale = 1
         self.y_scale = 1
         self.title=''
+        self.circles=[]
+        self.polylines=[]
 
     def set_scale(self,x_scale:float, y_scale:float) -> None:
         self.x_scale = x_scale
@@ -20,7 +22,23 @@ class SVGLayout():
         self.title = title
         print('Setting title to '+title)
 
+    def add_circle(self,x:float, y:float, radius:float) -> None:
+        self.circles.append((x,y,radius))
 
+    def add_polyline(self,points:list[tuple[float, float]], width:float) -> None:
+        self.polylines.append((points,width))
+
+
+    def print_geometry(self) -> None:
+        print(self.title)
+        print('x_scale',self.x_scale,'y_scale', self.y_scale)
+        print('Circles')
+        for circle in self.circles:
+            print(circle)
+
+        print('Polylines')
+        for polyline in self.polylines:
+            print(polyline)
 
 class SVGParser:
     """
@@ -52,7 +70,10 @@ class SVGParser:
         self.svg=SVGLayout()
 
 
+
     def parse(self)->SVGLayout:
+
+        current_context=dict()
 
         for root in self.soup.children:
             # print(root)
@@ -64,24 +85,90 @@ class SVGParser:
                     if tag.name == 'title':
                         self.svg.set_title(tag.string)
                     elif tag.name == 'g':
-                        print('Parsing G-tag')
+                        # print(' Parsing G-tag', tag.attrs)
+                        self.parse_tag_g(tag,current_context)
                     else:
                         print(tag.name)
                         print(tag.attrs)
                         print(tag.string)
                         print('===========================================================')
                 else:
-                    print(type(tag))
-                    print(tag.string)
-                    print('===========================================================')
+                    pass
+                    # print('===',type(tag))
+                    # print('"',tag.string,'"')
+                    # print('===========================================================')
 
         return self.svg
 
 
     # Recursively parse the tag <G
-    def parse_tag_g(self, tag: BeautifulSoup, current_context) -> None:
-        pass
+    def parse_tag_g(self, tag_g: element.Tag, current_context:dict) -> None:
+        print('  Parsing G-tag', tag_g.attrs)
+        print('    IN CONTEXT:', current_context)
+        context=current_context.copy()
+        # print('    Proceed attrs', tag_g.attrs)
+        for attr,value in tag_g.attrs.items():
+            # print(attr, value)
+            context[attr]=value
+        # print('CONTEXT:',context)
 
+        for tag in tag_g.contents:
+            if isinstance(tag, element.Tag):
+                if tag.name == 'g':
+                    self.parse_tag_g(tag, context)
+
+                elif tag.name == 'path':
+                    print('   Parsing path', tag.attrs)
+                    print('     IN CONTEXT:', context)
+                    print()
+
+                elif tag.name == 'rect':
+                    print('   Parsing rect', tag.attrs)
+                    print('     IN CONTEXT:', context)
+                    print()
+
+                elif tag.name == 'polyline':
+                    # print('   Parsing polyline', tag.attrs)
+                    # print('     IN CONTEXT:', context)
+                    # print()
+                    self.parse_polyline(tag, context)
+
+                elif tag.name == 'circle':
+                    # print('   Parsing circle', tag.attrs)
+                    # print('     IN CONTEXT:', context)
+                    # print()
+                    self.parse_circle(tag, context)
+
+                else:
+                    print(tag.name)
+                    print(tag.attrs)
+                    print(tag.string)
+                    print('===========================================================')
+            else:
+                pass
+                # print('===', type(tag))
+                # print('"', tag.string, '"')
+                # print('===========================================================')
+
+    def parse_circle(self, circle: element.Tag, current_context:dict) -> None:
+        print('  Parsing circle', circle.attrs)
+        print('    IN CONTEXT:', current_context)
+        print()
+        self.svg.add_circle(float(circle.attrs['cx']), float(circle.attrs['cy']), float(circle.attrs['r']))
+
+    def parse_polyline(self, polyline: element.Tag, current_context:dict) -> None:
+        print('  Parsing polyline', polyline.attrs)
+        print('    IN CONTEXT:', current_context)
+        print()
+        points=polyline.attrs['points']
+        path=[]
+        for point in points.split(' '):
+            if point:
+                pair=point.split(',')
+                path.append((float(pair[0]), float(pair[1])))
+                # print(point.split(','))
+        self.svg.add_polyline(path, float(current_context['stroke-width']))
+        # print(path)
 
     def get_svg_dimensions(self) -> Dict[str, float]:
         """

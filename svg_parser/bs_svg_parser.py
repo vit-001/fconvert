@@ -1,10 +1,25 @@
 # -*- coding: utf-8 -*-
 __author__ = 'Nikitin'
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, element
 import xml.etree.ElementTree as ET
 from typing import List, Dict, Optional, Tuple
 import re
+
+class SVGLayout():
+    def __init__(self):
+        self.x_scale = 1
+        self.y_scale = 1
+        self.title=''
+
+    def set_scale(self,x_scale:float, y_scale:float) -> None:
+        self.x_scale = x_scale
+        self.y_scale = y_scale
+
+    def set_title(self,title:str) -> None:
+        self.title = title
+        print('Setting title to '+title)
+
 
 
 class SVGParser:
@@ -33,6 +48,40 @@ class SVGParser:
 
         if not self.svg_element:
             raise ValueError("SVG элемент не найден в документе")
+
+        self.svg=SVGLayout()
+
+
+    def parse(self)->SVGLayout:
+
+        for root in self.soup.children:
+            # print(root)
+            print(root.name)
+            print(root.attrs)
+            print('+++++++++++++++++++++++++++++++++++++++++++++++++++')
+            for tag in root.contents:
+                if isinstance(tag, element.Tag):
+                    if tag.name == 'title':
+                        self.svg.set_title(tag.string)
+                    elif tag.name == 'g':
+                        print('Parsing G-tag')
+                    else:
+                        print(tag.name)
+                        print(tag.attrs)
+                        print(tag.string)
+                        print('===========================================================')
+                else:
+                    print(type(tag))
+                    print(tag.string)
+                    print('===========================================================')
+
+        return self.svg
+
+
+    # Recursively parse the tag <G
+    def parse_tag_g(self, tag: BeautifulSoup, current_context) -> None:
+        pass
+
 
     def get_svg_dimensions(self) -> Dict[str, float]:
         """

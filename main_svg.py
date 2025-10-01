@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 __author__ = 'Nikitin'
 
+import sys
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox, scrolledtext
 import re
@@ -25,10 +26,14 @@ class ProteusSvgParser:
 
     def parse(self, svg_file):
         self.parser = SVGParser(file_path=svg_file)
-        print(self.parser.get_svg_dimensions())
-        for item in self.parser.get_groups():
-            print(item)
-            print('===========================================================')
+
+        self.parser.parse()
+
+
+        # print(self.parser.get_svg_dimensions())
+        # for item in self.parser.get_groups():
+        #     print(item)
+        #     print('===========================================================')
 
 
 
@@ -389,44 +394,44 @@ class SVGParserApp:
             messagebox.showwarning("Предупреждение", "Введите SVG данные для парсинга")
             return
 
-        try:
-            commands = self.parser.parse(self.svg_filename)
+        # try:
+        commands = self.parser.parse(self.svg_filename)
 
-            print('Parcing done..')
+        print('Parcing done..')
 
-            # Вывод результатов
-            self.result_text.delete(1.0, tk.END)
-            self.result_text.insert(tk.END, "=== РЕЗУЛЬТАТЫ ПАРСИНГА ===\n\n")
-            self.result_text.insert(tk.END, f"Обработано команд: {len(commands)}\n")
-            self.result_text.insert(tk.END, f"Сгенерировано точек: {len(self.parser.points)}\n\n")
+        # Вывод результатов
+        # self.result_text.delete(1.0, tk.END)
+        # self.result_text.insert(tk.END, "=== РЕЗУЛЬТАТЫ ПАРСИНГА ===\n\n")
+        # self.result_text.insert(tk.END, f"Обработано команд: {len(commands)}\n")
+        # self.result_text.insert(tk.END, f"Сгенерировано точек: {len(self.parser.points)}\n\n")
 
-            # Статистика команд
-            stats = self.parser.get_statistics()
-            self.result_text.insert(tk.END, "СТАТИСТИКА КОМАНД:\n")
-            for cmd, count in sorted(stats.items()):
-                self.result_text.insert(tk.END, f"  {cmd}: {count}\n")
+        # Статистика команд
+        # stats = self.parser.get_statistics()
+        # self.result_text.insert(tk.END, "СТАТИСТИКА КОМАНД:\n")
+        # for cmd, count in sorted(stats.items()):
+        #     self.result_text.insert(tk.END, f"  {cmd}: {count}\n")
 
-            # Диапазон координат
-            coord_range = self.parser.get_coordinate_range()
-            if coord_range:
-                self.result_text.insert(tk.END, f"\nДИАПАЗОН КООРДИНАТ:\n")
-                self.result_text.insert(tk.END, f"  X: {coord_range['x_min']:.1f} - {coord_range['x_max']:.1f}\n")
-                self.result_text.insert(tk.END, f"  Y: {coord_range['y_min']:.1f} - {coord_range['y_max']:.1f}\n")
-                self.result_text.insert(tk.END, f"  Размер: {coord_range['width']:.1f} x {coord_range['height']:.1f}\n")
+        # Диапазон координат
+        # coord_range = self.parser.get_coordinate_range()
+        # if coord_range:
+        #     self.result_text.insert(tk.END, f"\nДИАПАЗОН КООРДИНАТ:\n")
+        #     self.result_text.insert(tk.END, f"  X: {coord_range['x_min']:.1f} - {coord_range['x_max']:.1f}\n")
+        #     self.result_text.insert(tk.END, f"  Y: {coord_range['y_min']:.1f} - {coord_range['y_max']:.1f}\n")
+        #     self.result_text.insert(tk.END, f"  Размер: {coord_range['width']:.1f} x {coord_range['height']:.1f}\n")
 
-            # Детали команд
-            self.result_text.insert(tk.END, f"\nДЕТАЛИ КОМАНД (первые 30):\n")
-            for i, cmd in enumerate(commands[:30]):
-                params_str = ", ".join(str(p) for p in cmd['parameters'])
-                self.result_text.insert(tk.END, f"{i + 1:3d}. {cmd['code']} {params_str}\n")
+        # Детали команд
+        # self.result_text.insert(tk.END, f"\nДЕТАЛИ КОМАНД (первые 30):\n")
+        # for i, cmd in enumerate(commands[:30]):
+        #     params_str = ", ".join(str(p) for p in cmd['parameters'])
+        #     self.result_text.insert(tk.END, f"{i + 1:3d}. {cmd['code']} {params_str}\n")
 
-            if len(commands) > 30:
-                self.result_text.insert(tk.END, f"... и еще {len(commands) - 30} команд\n")
+        # if len(commands) > 30:
+        #     self.result_text.insert(tk.END, f"... и еще {len(commands) - 30} команд\n")
+        #
+        # self.status_var.set(f"Парсинг завершен. Команд: {len(commands)}, Точек: {len(self.parser.points)}")
 
-            self.status_var.set(f"Парсинг завершен. Команд: {len(commands)}, Точек: {len(self.parser.points)}")
-
-        except Exception as e:
-            messagebox.showerror("Ошибка", f"Ошибка при парсинге SVG: {str(e)}")
+        # except Exception as e:
+        #     messagebox.showerror("Ошибка", f"Ошибка при парсинге SVG: {str(e)}")
 
     def show_plot(self):
         """Отображение графика"""
@@ -558,6 +563,10 @@ class SVGParserApp:
 def main():
     root = tk.Tk()
     app = SVGParserApp(root)
+
+    if len(sys.argv)>1:
+        app.svg_filename=sys.argv[1]
+
     root.mainloop()
 
 

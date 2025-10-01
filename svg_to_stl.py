@@ -258,6 +258,6 @@ if __name__ == "__main__":
     # converter.convert_svg_to_stl("dxf/1.svg", "dxf/1simple.stl")
 
     # Конвертация продвинутым методом (если установлены библиотеки)
-    convert_svg_to_stl_advanced("dxf/1.svg", "dxf/1prop.stl", extrusion_height=2.0)
+    convert_svg_to_stl_advanced("svg/1.svg", "svg/1prop.stl", extrusion_height=2.0)
 
     print("Конвертация завершена!")

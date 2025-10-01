@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="30.5mm" height="16.4mm"
+     viewBox="0 0 3050 1640"
+     xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+    <title>Proteus Design Suite SVG export</title>
+    <desc>Created by Proteus Design Suite</desc>
+    <defs>
+    </defs>
+    <g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel">
+
+        <g fill="#000000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <rect x="0" y="0" width="3050" height="1640"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2089" cy="1373" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2333,524 2783,524 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2783" cy="524" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2783,524 2783,1200 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2783" cy="1200" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2783,1200 2610,1373 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2610" cy="1373" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2610,1373 2089,1373 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2089" cy="1373" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2089,1373 2013,1296 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="2013" cy="1296" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#c00000" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="2013,1296 2013,1044 "/>
+        </g>
+
+        <g fill="none" stroke="#0000c0" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="463,1174 463,819 "/>
+        </g>
+
+        <g fill="#0000c0" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <circle cx="463" cy="819" r="12"/>
+        </g>
+
+        <g fill="none" stroke="#0000c0" stroke-opacity="1" stroke-width="25" stroke-linecap="round"
+           stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <polyline fill="none" vector-effect="none" points="463,819 653,628 "/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,427 L1601,421 L1601,419 L1602,417 L1603,414 L1605,412 L1607,411 L1609,410 L1611,409 L1614,409 L1672,409 L1675,409 L1677,410 L1679,411 L1681,412 L1683,414 L1684,417 L1685,419 L1685,421 L1685,427 L1685,429 L1684,431 L1683,434 L1681,436 L1679,437 L1677,438 L1675,439 L1672,439 L1614,439 L1611,439 L1609,438 L1607,437 L1605,436 L1603,434 L1602,431 L1601,429 L1601,427"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,477 L1601,471 L1601,469 L1602,467 L1603,464 L1605,462 L1607,461 L1609,460 L1611,459 L1614,459 L1672,459 L1675,459 L1677,460 L1679,461 L1681,462 L1683,464 L1684,467 L1685,469 L1685,471 L1685,477 L1685,479 L1684,481 L1683,484 L1681,486 L1679,487 L1677,488 L1675,489 L1672,489 L1614,489 L1611,489 L1609,488 L1607,487 L1605,486 L1603,484 L1602,481 L1601,479 L1601,477"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,527 L1601,521 L1601,519 L1602,517 L1603,514 L1605,512 L1607,511 L1609,510 L1611,509 L1614,509 L1672,509 L1675,509 L1677,510 L1679,511 L1681,512 L1683,514 L1684,517 L1685,519 L1685,521 L1685,527 L1685,529 L1684,531 L1683,534 L1681,536 L1679,537 L1677,538 L1675,539 L1672,539 L1614,539 L1611,539 L1609,538 L1607,537 L1605,536 L1603,534 L1602,531 L1601,529 L1601,527"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,577 L1601,571 L1601,569 L1602,567 L1603,564 L1605,562 L1607,561 L1609,560 L1611,559 L1614,559 L1672,559 L1675,559 L1677,560 L1679,561 L1681,562 L1683,564 L1684,567 L1685,569 L1685,571 L1685,577 L1685,579 L1684,581 L1683,584 L1681,586 L1679,587 L1677,588 L1675,589 L1672,589 L1614,589 L1611,589 L1609,588 L1607,587 L1605,586 L1603,584 L1602,581 L1601,579 L1601,577"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,627 L1601,621 L1601,619 L1602,617 L1603,614 L1605,612 L1607,611 L1609,610 L1611,609 L1614,609 L1672,609 L1675,609 L1677,610 L1679,611 L1681,612 L1683,614 L1684,617 L1685,619 L1685,621 L1685,627 L1685,629 L1684,631 L1683,634 L1681,636 L1679,637 L1677,638 L1675,639 L1672,639 L1614,639 L1611,639 L1609,638 L1607,637 L1605,636 L1603,634 L1602,631 L1601,629 L1601,627"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,677 L1601,671 L1601,669 L1602,667 L1603,664 L1605,662 L1607,661 L1609,660 L1611,659 L1614,659 L1672,659 L1675,659 L1677,660 L1679,661 L1681,662 L1683,664 L1684,667 L1685,669 L1685,671 L1685,677 L1685,679 L1684,681 L1683,684 L1681,686 L1679,687 L1677,688 L1675,689 L1672,689 L1614,689 L1611,689 L1609,688 L1607,687 L1605,686 L1603,684 L1602,681 L1601,679 L1601,677"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,727 L1601,721 L1601,719 L1602,717 L1603,714 L1605,712 L1607,711 L1609,710 L1611,709 L1614,709 L1672,709 L1675,709 L1677,710 L1679,711 L1681,712 L1683,714 L1684,717 L1685,719 L1685,721 L1685,727 L1685,729 L1684,731 L1683,734 L1681,736 L1679,737 L1677,738 L1675,739 L1672,739 L1614,739 L1611,739 L1609,738 L1607,737 L1605,736 L1603,734 L1602,731 L1601,729 L1601,727"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,777 L1601,771 L1601,769 L1602,767 L1603,764 L1605,762 L1607,761 L1609,760 L1611,759 L1614,759 L1672,759 L1675,759 L1677,760 L1679,761 L1681,762 L1683,764 L1684,767 L1685,769 L1685,771 L1685,777 L1685,779 L1684,781 L1683,784 L1681,786 L1679,787 L1677,788 L1675,789 L1672,789 L1614,789 L1611,789 L1609,788 L1607,787 L1605,786 L1603,784 L1602,781 L1601,779 L1601,777"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,827 L1601,821 L1601,819 L1602,817 L1603,814 L1605,812 L1607,811 L1609,810 L1611,809 L1614,809 L1672,809 L1675,809 L1677,810 L1679,811 L1681,812 L1683,814 L1684,817 L1685,819 L1685,821 L1685,827 L1685,829 L1684,831 L1683,834 L1681,836 L1679,837 L1677,838 L1675,839 L1672,839 L1614,839 L1611,839 L1609,838 L1607,837 L1605,836 L1603,834 L1602,831 L1601,829 L1601,827"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,877 L1601,871 L1601,869 L1602,867 L1603,864 L1605,862 L1607,861 L1609,860 L1611,859 L1614,859 L1672,859 L1675,859 L1677,860 L1679,861 L1681,862 L1683,864 L1684,867 L1685,869 L1685,871 L1685,877 L1685,879 L1684,881 L1683,884 L1681,886 L1679,887 L1677,888 L1675,889 L1672,889 L1614,889 L1611,889 L1609,888 L1607,887 L1605,886 L1603,884 L1602,881 L1601,879 L1601,877"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,927 L1601,921 L1601,919 L1602,917 L1603,914 L1605,912 L1607,911 L1609,910 L1611,909 L1614,909 L1672,909 L1675,909 L1677,910 L1679,911 L1681,912 L1683,914 L1684,917 L1685,919 L1685,921 L1685,927 L1685,929 L1684,931 L1683,934 L1681,936 L1679,937 L1677,938 L1675,939 L1672,939 L1614,939 L1611,939 L1609,938 L1607,937 L1605,936 L1603,934 L1602,931 L1601,929 L1601,927"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1601,977 L1601,971 L1601,969 L1602,967 L1603,964 L1605,962 L1607,961 L1609,960 L1611,959 L1614,959 L1672,959 L1675,959 L1677,960 L1679,961 L1681,962 L1683,964 L1684,967 L1685,969 L1685,971 L1685,977 L1685,979 L1684,981 L1683,984 L1681,986 L1679,987 L1677,988 L1675,989 L1672,989 L1614,989 L1611,989 L1609,988 L1607,987 L1605,986 L1603,984 L1602,981 L1601,979 L1601,977"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1710,1002 L1716,1002 L1718,1002 L1720,1003 L1723,1004 L1725,1006 L1726,1008 L1727,1010 L1728,1012 L1728,1015 L1728,1073 L1728,1076 L1727,1078 L1726,1080 L1725,1082 L1723,1084 L1720,1085 L1718,1086 L1716,1086 L1710,1086 L1708,1086 L1706,1085 L1703,1084 L1701,1082 L1700,1080 L1699,1078 L1698,1076 L1698,1073 L1698,1015 L1698,1012 L1699,1010 L1700,1008 L1701,1006 L1703,1004 L1706,1003 L1708,1002 L1710,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1760,1002 L1766,1002 L1768,1002 L1770,1003 L1773,1004 L1775,1006 L1776,1008 L1777,1010 L1778,1012 L1778,1015 L1778,1073 L1778,1076 L1777,1078 L1776,1080 L1775,1082 L1773,1084 L1770,1085 L1768,1086 L1766,1086 L1760,1086 L1758,1086 L1756,1085 L1753,1084 L1751,1082 L1750,1080 L1749,1078 L1748,1076 L1748,1073 L1748,1015 L1748,1012 L1749,1010 L1750,1008 L1751,1006 L1753,1004 L1756,1003 L1758,1002 L1760,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1810,1002 L1816,1002 L1818,1002 L1820,1003 L1823,1004 L1825,1006 L1826,1008 L1827,1010 L1828,1012 L1828,1015 L1828,1073 L1828,1076 L1827,1078 L1826,1080 L1825,1082 L1823,1084 L1820,1085 L1818,1086 L1816,1086 L1810,1086 L1808,1086 L1806,1085 L1803,1084 L1801,1082 L1800,1080 L1799,1078 L1798,1076 L1798,1073 L1798,1015 L1798,1012 L1799,1010 L1800,1008 L1801,1006 L1803,1004 L1806,1003 L1808,1002 L1810,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1860,1002 L1866,1002 L1868,1002 L1870,1003 L1873,1004 L1875,1006 L1876,1008 L1877,1010 L1878,1012 L1878,1015 L1878,1073 L1878,1076 L1877,1078 L1876,1080 L1875,1082 L1873,1084 L1870,1085 L1868,1086 L1866,1086 L1860,1086 L1858,1086 L1856,1085 L1853,1084 L1851,1082 L1850,1080 L1849,1078 L1848,1076 L1848,1073 L1848,1015 L1848,1012 L1849,1010 L1850,1008 L1851,1006 L1853,1004 L1856,1003 L1858,1002 L1860,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1910,1002 L1916,1002 L1918,1002 L1920,1003 L1923,1004 L1925,1006 L1926,1008 L1927,1010 L1928,1012 L1928,1015 L1928,1073 L1928,1076 L1927,1078 L1926,1080 L1925,1082 L1923,1084 L1920,1085 L1918,1086 L1916,1086 L1910,1086 L1908,1086 L1906,1085 L1903,1084 L1901,1082 L1900,1080 L1899,1078 L1898,1076 L1898,1073 L1898,1015 L1898,1012 L1899,1010 L1900,1008 L1901,1006 L1903,1004 L1906,1003 L1908,1002 L1910,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1960,1002 L1966,1002 L1968,1002 L1970,1003 L1973,1004 L1975,1006 L1976,1008 L1977,1010 L1978,1012 L1978,1015 L1978,1073 L1978,1076 L1977,1078 L1976,1080 L1975,1082 L1973,1084 L1970,1085 L1968,1086 L1966,1086 L1960,1086 L1958,1086 L1956,1085 L1953,1084 L1951,1082 L1950,1080 L1949,1078 L1948,1076 L1948,1073 L1948,1015 L1948,1012 L1949,1010 L1950,1008 L1951,1006 L1953,1004 L1956,1003 L1958,1002 L1960,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2010,1002 L2016,1002 L2018,1002 L2020,1003 L2023,1004 L2025,1006 L2026,1008 L2027,1010 L2028,1012 L2028,1015 L2028,1073 L2028,1076 L2027,1078 L2026,1080 L2025,1082 L2023,1084 L2020,1085 L2018,1086 L2016,1086 L2010,1086 L2008,1086 L2006,1085 L2003,1084 L2001,1082 L2000,1080 L1999,1078 L1998,1076 L1998,1073 L1998,1015 L1998,1012 L1999,1010 L2000,1008 L2001,1006 L2003,1004 L2006,1003 L2008,1002 L2010,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2060,1002 L2066,1002 L2068,1002 L2070,1003 L2073,1004 L2075,1006 L2076,1008 L2077,1010 L2078,1012 L2078,1015 L2078,1073 L2078,1076 L2077,1078 L2076,1080 L2075,1082 L2073,1084 L2070,1085 L2068,1086 L2066,1086 L2060,1086 L2058,1086 L2056,1085 L2053,1084 L2051,1082 L2050,1080 L2049,1078 L2048,1076 L2048,1073 L2048,1015 L2048,1012 L2049,1010 L2050,1008 L2051,1006 L2053,1004 L2056,1003 L2058,1002 L2060,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2110,1002 L2116,1002 L2118,1002 L2120,1003 L2123,1004 L2125,1006 L2126,1008 L2127,1010 L2128,1012 L2128,1015 L2128,1073 L2128,1076 L2127,1078 L2126,1080 L2125,1082 L2123,1084 L2120,1085 L2118,1086 L2116,1086 L2110,1086 L2108,1086 L2106,1085 L2103,1084 L2101,1082 L2100,1080 L2099,1078 L2098,1076 L2098,1073 L2098,1015 L2098,1012 L2099,1010 L2100,1008 L2101,1006 L2103,1004 L2106,1003 L2108,1002 L2110,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2160,1002 L2166,1002 L2168,1002 L2170,1003 L2173,1004 L2175,1006 L2176,1008 L2177,1010 L2178,1012 L2178,1015 L2178,1073 L2178,1076 L2177,1078 L2176,1080 L2175,1082 L2173,1084 L2170,1085 L2168,1086 L2166,1086 L2160,1086 L2158,1086 L2156,1085 L2153,1084 L2151,1082 L2150,1080 L2149,1078 L2148,1076 L2148,1073 L2148,1015 L2148,1012 L2149,1010 L2150,1008 L2151,1006 L2153,1004 L2156,1003 L2158,1002 L2160,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2210,1002 L2216,1002 L2218,1002 L2220,1003 L2223,1004 L2225,1006 L2226,1008 L2227,1010 L2228,1012 L2228,1015 L2228,1073 L2228,1076 L2227,1078 L2226,1080 L2225,1082 L2223,1084 L2220,1085 L2218,1086 L2216,1086 L2210,1086 L2208,1086 L2206,1085 L2203,1084 L2201,1082 L2200,1080 L2199,1078 L2198,1076 L2198,1073 L2198,1015 L2198,1012 L2199,1010 L2200,1008 L2201,1006 L2203,1004 L2206,1003 L2208,1002 L2210,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2260,1002 L2266,1002 L2268,1002 L2270,1003 L2273,1004 L2275,1006 L2276,1008 L2277,1010 L2278,1012 L2278,1015 L2278,1073 L2278,1076 L2277,1078 L2276,1080 L2275,1082 L2273,1084 L2270,1085 L2268,1086 L2266,1086 L2260,1086 L2258,1086 L2256,1085 L2253,1084 L2251,1082 L2250,1080 L2249,1078 L2248,1076 L2248,1073 L2248,1015 L2248,1012 L2249,1010 L2250,1008 L2251,1006 L2253,1004 L2256,1003 L2258,1002 L2260,1002"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,977 L2291,971 L2291,969 L2292,967 L2293,964 L2295,962 L2297,961 L2299,960 L2301,959 L2304,959 L2362,959 L2365,959 L2367,960 L2369,961 L2371,962 L2373,964 L2374,967 L2375,969 L2375,971 L2375,977 L2375,979 L2374,981 L2373,984 L2371,986 L2369,987 L2367,988 L2365,989 L2362,989 L2304,989 L2301,989 L2299,988 L2297,987 L2295,986 L2293,984 L2292,981 L2291,979 L2291,977"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,927 L2291,921 L2291,919 L2292,917 L2293,914 L2295,912 L2297,911 L2299,910 L2301,909 L2304,909 L2362,909 L2365,909 L2367,910 L2369,911 L2371,912 L2373,914 L2374,917 L2375,919 L2375,921 L2375,927 L2375,929 L2374,931 L2373,934 L2371,936 L2369,937 L2367,938 L2365,939 L2362,939 L2304,939 L2301,939 L2299,938 L2297,937 L2295,936 L2293,934 L2292,931 L2291,929 L2291,927"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,877 L2291,871 L2291,869 L2292,867 L2293,864 L2295,862 L2297,861 L2299,860 L2301,859 L2304,859 L2362,859 L2365,859 L2367,860 L2369,861 L2371,862 L2373,864 L2374,867 L2375,869 L2375,871 L2375,877 L2375,879 L2374,881 L2373,884 L2371,886 L2369,887 L2367,888 L2365,889 L2362,889 L2304,889 L2301,889 L2299,888 L2297,887 L2295,886 L2293,884 L2292,881 L2291,879 L2291,877"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,827 L2291,821 L2291,819 L2292,817 L2293,814 L2295,812 L2297,811 L2299,810 L2301,809 L2304,809 L2362,809 L2365,809 L2367,810 L2369,811 L2371,812 L2373,814 L2374,817 L2375,819 L2375,821 L2375,827 L2375,829 L2374,831 L2373,834 L2371,836 L2369,837 L2367,838 L2365,839 L2362,839 L2304,839 L2301,839 L2299,838 L2297,837 L2295,836 L2293,834 L2292,831 L2291,829 L2291,827"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,777 L2291,771 L2291,769 L2292,767 L2293,764 L2295,762 L2297,761 L2299,760 L2301,759 L2304,759 L2362,759 L2365,759 L2367,760 L2369,761 L2371,762 L2373,764 L2374,767 L2375,769 L2375,771 L2375,777 L2375,779 L2374,781 L2373,784 L2371,786 L2369,787 L2367,788 L2365,789 L2362,789 L2304,789 L2301,789 L2299,788 L2297,787 L2295,786 L2293,784 L2292,781 L2291,779 L2291,777"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,727 L2291,721 L2291,719 L2292,717 L2293,714 L2295,712 L2297,711 L2299,710 L2301,709 L2304,709 L2362,709 L2365,709 L2367,710 L2369,711 L2371,712 L2373,714 L2374,717 L2375,719 L2375,721 L2375,727 L2375,729 L2374,731 L2373,734 L2371,736 L2369,737 L2367,738 L2365,739 L2362,739 L2304,739 L2301,739 L2299,738 L2297,737 L2295,736 L2293,734 L2292,731 L2291,729 L2291,727"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,677 L2291,671 L2291,669 L2292,667 L2293,664 L2295,662 L2297,661 L2299,660 L2301,659 L2304,659 L2362,659 L2365,659 L2367,660 L2369,661 L2371,662 L2373,664 L2374,667 L2375,669 L2375,671 L2375,677 L2375,679 L2374,681 L2373,684 L2371,686 L2369,687 L2367,688 L2365,689 L2362,689 L2304,689 L2301,689 L2299,688 L2297,687 L2295,686 L2293,684 L2292,681 L2291,679 L2291,677"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,627 L2291,621 L2291,619 L2292,617 L2293,614 L2295,612 L2297,611 L2299,610 L2301,609 L2304,609 L2362,609 L2365,609 L2367,610 L2369,611 L2371,612 L2373,614 L2374,617 L2375,619 L2375,621 L2375,627 L2375,629 L2374,631 L2373,634 L2371,636 L2369,637 L2367,638 L2365,639 L2362,639 L2304,639 L2301,639 L2299,638 L2297,637 L2295,636 L2293,634 L2292,631 L2291,629 L2291,627"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,577 L2291,571 L2291,569 L2292,567 L2293,564 L2295,562 L2297,561 L2299,560 L2301,559 L2304,559 L2362,559 L2365,559 L2367,560 L2369,561 L2371,562 L2373,564 L2374,567 L2375,569 L2375,571 L2375,577 L2375,579 L2374,581 L2373,584 L2371,586 L2369,587 L2367,588 L2365,589 L2362,589 L2304,589 L2301,589 L2299,588 L2297,587 L2295,586 L2293,584 L2292,581 L2291,579 L2291,577"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,527 L2291,521 L2291,519 L2292,517 L2293,514 L2295,512 L2297,511 L2299,510 L2301,509 L2304,509 L2362,509 L2365,509 L2367,510 L2369,511 L2371,512 L2373,514 L2374,517 L2375,519 L2375,521 L2375,527 L2375,529 L2374,531 L2373,534 L2371,536 L2369,537 L2367,538 L2365,539 L2362,539 L2304,539 L2301,539 L2299,538 L2297,537 L2295,536 L2293,534 L2292,531 L2291,529 L2291,527"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,477 L2291,471 L2291,469 L2292,467 L2293,464 L2295,462 L2297,461 L2299,460 L2301,459 L2304,459 L2362,459 L2365,459 L2367,460 L2369,461 L2371,462 L2373,464 L2374,467 L2375,469 L2375,471 L2375,477 L2375,479 L2374,481 L2373,484 L2371,486 L2369,487 L2367,488 L2365,489 L2362,489 L2304,489 L2301,489 L2299,488 L2297,487 L2295,486 L2293,484 L2292,481 L2291,479 L2291,477"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2291,427 L2291,421 L2291,419 L2292,417 L2293,414 L2295,412 L2297,411 L2299,410 L2301,409 L2304,409 L2362,409 L2365,409 L2367,410 L2369,411 L2371,412 L2373,414 L2374,417 L2375,419 L2375,421 L2375,427 L2375,429 L2374,431 L2373,434 L2371,436 L2369,437 L2367,438 L2365,439 L2362,439 L2304,439 L2301,439 L2299,438 L2297,437 L2295,436 L2293,434 L2292,431 L2291,429 L2291,427"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2260,312 L2266,312 L2268,312 L2270,313 L2273,314 L2275,316 L2276,318 L2277,320 L2278,322 L2278,325 L2278,383 L2278,386 L2277,388 L2276,390 L2275,392 L2273,394 L2270,395 L2268,396 L2266,396 L2260,396 L2258,396 L2256,395 L2253,394 L2251,392 L2250,390 L2249,388 L2248,386 L2248,383 L2248,325 L2248,322 L2249,320 L2250,318 L2251,316 L2253,314 L2256,313 L2258,312 L2260,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2210,312 L2216,312 L2218,312 L2220,313 L2223,314 L2225,316 L2226,318 L2227,320 L2228,322 L2228,325 L2228,383 L2228,386 L2227,388 L2226,390 L2225,392 L2223,394 L2220,395 L2218,396 L2216,396 L2210,396 L2208,396 L2206,395 L2203,394 L2201,392 L2200,390 L2199,388 L2198,386 L2198,383 L2198,325 L2198,322 L2199,320 L2200,318 L2201,316 L2203,314 L2206,313 L2208,312 L2210,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2160,312 L2166,312 L2168,312 L2170,313 L2173,314 L2175,316 L2176,318 L2177,320 L2178,322 L2178,325 L2178,383 L2178,386 L2177,388 L2176,390 L2175,392 L2173,394 L2170,395 L2168,396 L2166,396 L2160,396 L2158,396 L2156,395 L2153,394 L2151,392 L2150,390 L2149,388 L2148,386 L2148,383 L2148,325 L2148,322 L2149,320 L2150,318 L2151,316 L2153,314 L2156,313 L2158,312 L2160,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2110,312 L2116,312 L2118,312 L2120,313 L2123,314 L2125,316 L2126,318 L2127,320 L2128,322 L2128,325 L2128,383 L2128,386 L2127,388 L2126,390 L2125,392 L2123,394 L2120,395 L2118,396 L2116,396 L2110,396 L2108,396 L2106,395 L2103,394 L2101,392 L2100,390 L2099,388 L2098,386 L2098,383 L2098,325 L2098,322 L2099,320 L2100,318 L2101,316 L2103,314 L2106,313 L2108,312 L2110,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2060,312 L2066,312 L2068,312 L2070,313 L2073,314 L2075,316 L2076,318 L2077,320 L2078,322 L2078,325 L2078,383 L2078,386 L2077,388 L2076,390 L2075,392 L2073,394 L2070,395 L2068,396 L2066,396 L2060,396 L2058,396 L2056,395 L2053,394 L2051,392 L2050,390 L2049,388 L2048,386 L2048,383 L2048,325 L2048,322 L2049,320 L2050,318 L2051,316 L2053,314 L2056,313 L2058,312 L2060,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M2010,312 L2016,312 L2018,312 L2020,313 L2023,314 L2025,316 L2026,318 L2027,320 L2028,322 L2028,325 L2028,383 L2028,386 L2027,388 L2026,390 L2025,392 L2023,394 L2020,395 L2018,396 L2016,396 L2010,396 L2008,396 L2006,395 L2003,394 L2001,392 L2000,390 L1999,388 L1998,386 L1998,383 L1998,325 L1998,322 L1999,320 L2000,318 L2001,316 L2003,314 L2006,313 L2008,312 L2010,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1960,312 L1966,312 L1968,312 L1970,313 L1973,314 L1975,316 L1976,318 L1977,320 L1978,322 L1978,325 L1978,383 L1978,386 L1977,388 L1976,390 L1975,392 L1973,394 L1970,395 L1968,396 L1966,396 L1960,396 L1958,396 L1956,395 L1953,394 L1951,392 L1950,390 L1949,388 L1948,386 L1948,383 L1948,325 L1948,322 L1949,320 L1950,318 L1951,316 L1953,314 L1956,313 L1958,312 L1960,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1910,312 L1916,312 L1918,312 L1920,313 L1923,314 L1925,316 L1926,318 L1927,320 L1928,322 L1928,325 L1928,383 L1928,386 L1927,388 L1926,390 L1925,392 L1923,394 L1920,395 L1918,396 L1916,396 L1910,396 L1908,396 L1906,395 L1903,394 L1901,392 L1900,390 L1899,388 L1898,386 L1898,383 L1898,325 L1898,322 L1899,320 L1900,318 L1901,316 L1903,314 L1906,313 L1908,312 L1910,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1860,312 L1866,312 L1868,312 L1870,313 L1873,314 L1875,316 L1876,318 L1877,320 L1878,322 L1878,325 L1878,383 L1878,386 L1877,388 L1876,390 L1875,392 L1873,394 L1870,395 L1868,396 L1866,396 L1860,396 L1858,396 L1856,395 L1853,394 L1851,392 L1850,390 L1849,388 L1848,386 L1848,383 L1848,325 L1848,322 L1849,320 L1850,318 L1851,316 L1853,314 L1856,313 L1858,312 L1860,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1810,312 L1816,312 L1818,312 L1820,313 L1823,314 L1825,316 L1826,318 L1827,320 L1828,322 L1828,325 L1828,383 L1828,386 L1827,388 L1826,390 L1825,392 L1823,394 L1820,395 L1818,396 L1816,396 L1810,396 L1808,396 L1806,395 L1803,394 L1801,392 L1800,390 L1799,388 L1798,386 L1798,383 L1798,325 L1798,322 L1799,320 L1800,318 L1801,316 L1803,314 L1806,313 L1808,312 L1810,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1760,312 L1766,312 L1768,312 L1770,313 L1773,314 L1775,316 L1776,318 L1777,320 L1778,322 L1778,325 L1778,383 L1778,386 L1777,388 L1776,390 L1775,392 L1773,394 L1770,395 L1768,396 L1766,396 L1760,396 L1758,396 L1756,395 L1753,394 L1751,392 L1750,390 L1749,388 L1748,386 L1748,383 L1748,325 L1748,322 L1749,320 L1750,318 L1751,316 L1753,314 L1756,313 L1758,312 L1760,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <path vector-effect="none" fill-rule="evenodd"
+                  d="M1710,312 L1716,312 L1718,312 L1720,313 L1723,314 L1725,316 L1726,318 L1727,320 L1728,322 L1728,325 L1728,383 L1728,386 L1727,388 L1726,390 L1725,392 L1723,394 L1720,395 L1718,396 L1716,396 L1710,396 L1708,396 L1706,395 L1703,394 L1701,392 L1700,390 L1699,388 L1698,386 L1698,383 L1698,325 L1698,322 L1699,320 L1700,318 L1701,316 L1703,314 L1706,313 L1708,312 L1710,312"/>
+        </g>
+
+        <g fill="#c00000" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <rect x="1723" y="434" width="530" height="530"/>
+        </g>
+
+        <g fill="#0000c0" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <rect x="285" y="336" width="736" height="584"/>
+        </g>
+
+        <g fill="#0000c0" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <rect x="336" y="1022" width="254" height="304"/>
+        </g>
+
+        <g fill="#0000c0" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+           font-family="MS Shell Dlg 2" font-size="291.042" font-weight="400" font-style="normal"
+        >
+            <rect x="717" y="1022" width="254" height="304"/>
+        </g>
+    </g>
+</svg>

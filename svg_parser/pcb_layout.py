@@ -54,6 +54,7 @@ class PcbLayout():
         self.rects = []
         self.polylines = []
         self.paths = []
+        self.colors = set()
 
     @property
     def x_scale(self) -> float:
@@ -73,15 +74,19 @@ class PcbLayout():
         self.title = title
 
     def add_circle(self, circle: Circle) -> None:
+        self.colors.add(circle.color)
         self.circles.append(circle)
 
     def add_rect(self, rect: Rect) -> None:
+        self.colors.add(rect.color)
         self.rects.append(rect)
 
     def add_polyline(self, polyline:Polyline) -> None:
+        self.colors.add(polyline.color)
         self.polylines.append(polyline)
 
     def add_path(self, path:Path) -> None:
+        self.colors.add(path.color)
         self.paths.append(path)
 
     def print_geometry(self) -> None:

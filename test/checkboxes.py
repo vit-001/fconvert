@@ -48,9 +48,9 @@ class AdvancedDynamicCheckboxes:
         self.count_label.pack(anchor="w")
 
         # Фрейм с прокруткой
-        self.create_scrollable_frame()
+        # self.create_scrollable_frame()
 
-    def create_scrollable_frame(self):
+    # def create_scrollable_frame(self):
         """Создает прокручиваемую область"""
         # Canvas и Scrollbar
         self.canvas = tk.Canvas(self.checkbox_container, height=300)

@@ -9,6 +9,8 @@ import math
 from solid2 import cube, text, cylinder, polygon, set_global_fn
 
 from svg_parser.bs_svg_parser_new import SVGParser
+from view_tkinter.widgets.checkbox_frame import CheckboxFrame
+
 
 class SVGParserApp:
     def __init__(self, root):
@@ -65,9 +67,11 @@ class SVGParserApp:
         self.hpgl_text = scrolledtext.ScrolledText(left_frame, width=50, height=15)
         self.hpgl_text.grid(row=1, column=0, sticky=(tk.W, tk.E, tk.N, tk.S))
 
-        ttk.Label(left_frame, text="Результаты парсинга:").grid(row=2, column=0, sticky=tk.W, pady=(10, 0))
-        self.result_text = scrolledtext.ScrolledText(left_frame, width=50, height=15)
-        self.result_text.grid(row=3, column=0, sticky=(tk.W, tk.E, tk.N, tk.S))
+        # ttk.Label(left_frame, text="Цвета в SVG").grid(row=2, column=0, sticky=tk.W, pady=(10, 0))
+
+        # self.colors = scrolledtext.ScrolledText(left_frame, width=50, height=15)
+        self.colors = CheckboxFrame(left_frame,"Цвета в SVG")
+        self.colors.grid(row=3, column=0, sticky=(tk.W, tk.E, tk.N, tk.S))
 
         left_frame.rowconfigure(1, weight=1)
         left_frame.rowconfigure(3, weight=1)
@@ -103,6 +107,15 @@ class SVGParserApp:
         self.parser = SVGParser(file_path=self.svg_filename)
 
         print('Parcing done..')
+
+        self.colors.clear()
+        svg = self.parser.get_svg()
+        # print('Colors=', svg.colors)
+        for color in sorted(svg.colors):
+            print('Color=', color)
+            self.colors.add_checkbox(color)
+
+
 
     def show_plot(self):
         if not self.parser:
@@ -192,12 +205,12 @@ class SVGParserApp:
 
         depth = 1.0
         colors= {
-                 # '#8a00e6',
+                 '#ffffff',
                  # '#808000',
                  # 'none',
                  # '#000000',
                  # '#c00000',
-                 '#0000c0'
+                 '#000000'
                  }
 
         model = cylinder(h=1.0, r=1.0)
@@ -244,7 +257,7 @@ class SVGParserApp:
         """Очистка всех данных"""
         self.parser = None
         self.hpgl_text.delete(1.0, tk.END)
-        self.result_text.delete(1.0, tk.END)
+        self.colors.delete(1.0, tk.END)
 
         for widget in self.plot_frame.winfo_children():
             widget.destroy()
